@@ -1,0 +1,4 @@
+Noto Sans CJK SC (Subset)
+Copyright 2014-2026 Google LLC.
+Licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL
